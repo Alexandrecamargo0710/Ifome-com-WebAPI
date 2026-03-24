@@ -1,0 +1,28 @@
+.cabeçalho{
+    a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-style: solid;
+    }
+
+    a:hover {
+    color: white;
+    transition: 0.3s;
+    }
+
+    hr, .separador {
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    margin: 15px 0;
+    }
+    
+    nav { 
+    font-family: Montserrat, monospace;
+    color: whitesmoke;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 50px;
+    font-size: 25px;
+    }
+}

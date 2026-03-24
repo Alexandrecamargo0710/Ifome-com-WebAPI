@@ -1,0 +1,98 @@
+body {
+    background-color: #0b1f24;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.lista-carrinho {
+    list-style: none;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.carrinho {
+    max-width: 800px;
+    margin: 0 auto;   
+    padding: 20px;  
+}
+
+.card-item-carrinho {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 60%;
+    background: #1a1a1a;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+}
+
+.btn-limpar {
+    margin-left: 35%;
+    background-color: #ffffff;
+    color: rgb(218, 2, 2);
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 25%;
+}
+
+.btn-limpar:hover {
+    color: white;
+    background-color: rgb(218, 2, 2);
+    transition: 0.3s;
+}
+
+.btnMais {
+    width: 35%;
+}
+
+.btnMenos {
+    margin-right: 10px ;
+    width: 35%;
+}
+
+.btnMais:hover {
+    cursor: pointer;
+    color: white;
+    background-color: #4bcb58;
+    transition: 0.3s;
+}
+
+.btnMenos:hover {
+    cursor: pointer;
+    color: white;
+    background-color: rgb(218, 2, 2);
+    transition: 0.3s;
+}
+
+h3 {
+    min-width: 150px;
+}
+
+.controles-qtd {
+    display: flex;
+    align-items: center; 
+    gap: 10px; 
+}
+
+.controles-qtd button {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.controles-qtd span {
+    font-weight: bold;
+    min-width: 20px;
+    text-align: center;
+}

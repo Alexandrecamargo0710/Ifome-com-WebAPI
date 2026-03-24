@@ -1,0 +1,121 @@
+.cabeçalho{
+    a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-style: solid;
+    }
+
+    a:hover {
+    color: white;
+    transition: 0.3s;
+    }
+
+    hr, .separador {
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    margin: 15px 0;
+    }
+    
+    nav { 
+    font-family: 'Montserrat', monospace;
+    color: whitesmoke;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 50px;
+    font-size: 25px;
+    }
+}
+
+body {
+    background-color: #0b1f24;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container-cardapio {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card-produto {
+    background-color: #162e35;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 350px;
+}
+
+.card-produto:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.img-container {
+    width: 100%;
+    aspect-ratio: 16 / 9; 
+    overflow: hidden;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.info h3 {
+    margin: 0 0 10px 0;
+    color: #fff;
+}
+
+.info p {
+    font-size: 0.9em;
+    color: #ccc;
+    margin-bottom: 10px;
+    min-height: 50px;
+}
+
+.preco {
+    display: block;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #4CAF50;
+    margin: 15px 0;
+}
+
+.btn-add {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Montserrat', monospace;
+}
+
+.btn-add:hover {
+    background-color: white;
+    color: #0b1f24;
+}
